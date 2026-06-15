@@ -1,0 +1,8 @@
+{
+  "log_type": "CLOUDIAN_HYPERSTORE",
+  "product": "Cloudian Hyperstore",
+  "vendor": "Cloudian",
+  "supported_format": "SYSLOG",
+  "category": "Storage Solutions",
+  "references": "https://cloudian.com/products/hyperstore/"
+}

@@ -1,0 +1,440 @@
+{
+  "events": [
+    {
+      "event": {
+        "timestamp": "2021-04-21T05:16:51.357Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "eventTimestamp": "2021-04-21T05:16:51.357Z",
+              "eventType": "NETWORK_CONNECTION",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "http": {
+                "method": "GETDIGEST",
+                "referralUrl": "/hostname-placeholder/ec/hash-placeholder/hash-placeholder/033/097/hash-placeholder.1618982210221579180-AC109D16",
+                "responseCode": 200
+              }
+            },
+            "principal": {
+              "application": "HSREQ",
+              "asset": {
+                "hostname": "hostname-placeholder",
+                "ip": [
+                  "1.1.1.1"
+                ]
+              },
+              "hostname": "hostname-placeholder",
+              "ip": [
+                "1.1.1.1"
+              ],
+              "process": {
+                "pid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            "target": {
+              "process": {
+                "file": {
+                  "fullPath": "/ecdigest/example.org%2Fexample.org-sl-example.org-0%2Fblobstore%2F123%2F387%2F00000000-0000-0000-0000-000000000000-vm-146687%2F00000000-0000-0000-0000-000000000000-vm-146687-2000_0_536870912000%2F.metadata_backup%2F16926_00000000-0000-0000-0000-000000000000.bak.gz"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-21T05:16:51.669Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "description": "0 ,objects from delete queue",
+              "eventTimestamp": "2021-04-21T05:16:51.669Z",
+              "eventType": "GENERIC_EVENT",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "S3APP",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T22:59:33Z",
+        "idm": {
+          "readOnlyUdm": {
+            "extensions": {
+              "auth": {}
+            },
+            "metadata": {
+              "eventTimestamp": "2021-04-20T22:59:33Z",
+              "eventType": "USER_LOGIN",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "sshd[0000]",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            },
+            "target": {
+              "asset": {
+                "ip": [
+                  "127.0.0.1"
+                ]
+              },
+              "ip": [
+                "127.0.0.1"
+              ],
+              "port": 48224,
+              "user": {
+                "userDisplayName": "Name-Placeholder"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T22:59:33Z",
+        "idm": {
+          "readOnlyUdm": {
+            "extensions": {
+              "auth": {}
+            },
+            "metadata": {
+              "description": "session opened",
+              "eventTimestamp": "2021-04-20T22:59:33Z",
+              "eventType": "USER_LOGIN",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "sshd[0000]",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            },
+            "target": {
+              "user": {
+                "userDisplayName": "Name-Placeholder"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T22:59:33Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "description": "disconnected by user",
+              "eventTimestamp": "2021-04-20T22:59:33Z",
+              "eventType": "GENERIC_EVENT",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "sshd[0000]",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            },
+            "target": {
+              "asset": {
+                "ip": [
+                  "127.0.0.1"
+                ]
+              },
+              "ip": [
+                "127.0.0.1"
+              ],
+              "port": 48224
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T22:59:33Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "description": "Disconnected",
+              "eventTimestamp": "2021-04-20T22:59:33Z",
+              "eventType": "NETWORK_CONNECTION",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "sshd[0000]",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            },
+            "target": {
+              "asset": {
+                "ip": [
+                  "127.0.0.1"
+                ]
+              },
+              "ip": [
+                "127.0.0.1"
+              ],
+              "port": 48224
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T22:59:33Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "description": "Created slice User Slice of Name-Placeholder.",
+              "eventTimestamp": "2021-04-20T22:59:33Z",
+              "eventType": "GENERIC_EVENT",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "principal": {
+              "application": "systemd",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T21:52:13Z",
+        "idm": {
+          "readOnlyUdm": {
+            "extensions": {
+              "auth": {}
+            },
+            "metadata": {
+              "description": "New session",
+              "eventTimestamp": "2021-04-20T21:52:13Z",
+              "eventType": "USER_LOGIN",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "sessionId": "272973"
+            },
+            "principal": {
+              "application": "systemd-logind",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            },
+            "target": {
+              "user": {
+                "userDisplayName": "root."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-20T21:52:14Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "description": "Removed session",
+              "eventTimestamp": "2021-04-20T21:52:14Z",
+              "eventType": "GENERIC_EVENT",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "sessionId": "272973"
+            },
+            "principal": {
+              "application": "systemd-logind",
+              "asset": {
+                "hostname": "hostname-placeholder"
+              },
+              "hostname": "hostname-placeholder"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-21T05:16:51.592Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "eventTimestamp": "2021-04-21T05:16:51.592Z",
+              "eventType": "NETWORK_CONNECTION",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "http": {
+                "method": "GET",
+                "referralUrl": "/hostname-placeholder/ec/hash-placeholder/hash-placeholder/113/188/hash-placeholder.1618982000506367284-AC160B97",
+                "responseCode": 200
+              }
+            },
+            "principal": {
+              "application": "HSREQ",
+              "asset": {
+                "hostname": "hostname-placeholder",
+                "ip": [
+                  "1.1.1.1"
+                ]
+              },
+              "hostname": "hostname-placeholder",
+              "ip": [
+                "1.1.1.1"
+              ],
+              "process": {
+                "pid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            "target": {
+              "process": {
+                "file": {
+                  "fullPath": "/ec/example.org%2Fm-MDBhNTEzODUxNjE4OTgyMDAwNTA1%2Fsou-rf2-example.org-0%2Fblobstore%2F454%2F376%2F00000000-0000-0000-0000-000000000000-vm-709881%2F00000000-0000-0000-0000-000000000000-vm-709881-2000_0_536870912000%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_00000000-0000-0000-0000-000000000000%2Fdata.patch..0035.7"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-21T05:16:51.596Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "eventTimestamp": "2021-04-21T05:16:51.596Z",
+              "eventType": "NETWORK_CONNECTION",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "http": {
+                "method": "DELETE",
+                "referralUrl": "/hostname-placeholder/ec/hash-placeholder/hash-placeholder/203/090/hash-placeholder.1618957105315241114-AC109D15",
+                "responseCode": 200
+              }
+            },
+            "principal": {
+              "application": "HSREQ",
+              "asset": {
+                "hostname": "hostname-placeholder",
+                "ip": [
+                  "1.1.1.1"
+                ]
+              },
+              "hostname": "hostname-placeholder",
+              "ip": [
+                "1.1.1.1"
+              ],
+              "process": {
+                "pid": "UNKNOWN"
+              }
+            },
+            "target": {
+              "process": {
+                "file": {
+                  "fullPath": "/ec/example.org%2Fexample.org-sl-example.org-0%2Fblobstore%2F305%2F450%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_0_112589990684262400%2F.metadata_backup%2F86770_00000000-0000-0000-0000-000000000000.bak.gz"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": {
+        "timestamp": "2021-04-21T04:59:31.007Z",
+        "idm": {
+          "readOnlyUdm": {
+            "metadata": {
+              "eventTimestamp": "2021-04-21T04:59:31.007Z",
+              "eventType": "NETWORK_CONNECTION",
+              "logType": "CLOUDIAN_HYPERSTORE",
+              "productName": "Cloudian Hyperstore",
+              "vendorName": "Cloudian"
+            },
+            "network": {
+              "http": {
+                "method": "PUT",
+                "referralUrl": "/hostname-placeholder/ec/hash-placeholder/hash-placeholder/246/241/hash-placeholder.1618981095511504149-AC109D14",
+                "responseCode": 200
+              }
+            },
+            "principal": {
+              "application": "HSREQ",
+              "asset": {
+                "hostname": "hostname-placeholder",
+                "ip": [
+                  "1.1.1.1"
+                ]
+              },
+              "hostname": "hostname-placeholder",
+              "ip": [
+                "1.1.1.1"
+              ],
+              "process": {
+                "pid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            "target": {
+              "process": {
+                "file": {
+                  "fullPath": "/ec/example.org%2Fm-MDA3ZjczNTYxNjE4OTgxMDk1NTEx%2Fexample.org-sl-example.org-0%2Fblobstore%2F014%2F305%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_0_112589990684262400%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_00000000-0000-0000-0000-000000000000%2Fdata.patch.00002..0077.4"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

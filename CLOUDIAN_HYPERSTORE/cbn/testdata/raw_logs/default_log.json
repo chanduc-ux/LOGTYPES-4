@@ -1,0 +1,57 @@
+{
+  "create_time": "2021-04-21T00:08:51.444711Z",
+  "raw_logs": {
+    "entries": [
+      {
+        "collection_time": "2021-04-21T05:16:51.358394560Z",
+        "data": "\u003c14\u003e1 2021-04-20T23:16:51.357-06:00 hostname-placeholder HSREQ 0000 - [Name-Placeholder@18060 REQID=\"00000000-0000-0000-0000-000000000000\"] 2021-04-20 23:16:51,357|1.1.1.1|00000000-0000-0000-0000-000000000000|200|GETDIGEST|/ecdigest/example.org%2Fexample.org-sl-example.org-0%2Fblobstore%2F123%2F387%2F00000000-0000-0000-0000-000000000000-vm-146687%2F00000000-0000-0000-0000-000000000000-vm-146687-2000_0_536870912000%2F.metadata_backup%2F16926_00000000-0000-0000-0000-000000000000.bak.gz|/hostname-placeholder/ec/hash-placeholder/hash-placeholder/033/097/hash-placeholder.1618982210221579180-AC109D16|0|72|74fffcb8915efaebc52a42926cd60767\n"
+      },
+      {
+        "collection_time": "2021-04-21T05:16:51.670871596Z",
+        "data": "\u003c14\u003e1 2021-04-20T23:16:51.669-06:00 hostname-placeholder S3APP 0000 - - Purged: 0 ,objects from delete queue\n"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:33.371979482Z",
+        "data": "\u003c86\u003eApr 20 22:59:33 hostname-placeholder sshd[0000]: Accepted publickey for Name-Placeholder from 127.0.0.1 port 48224 ssh2: RSA SHA256:hash-placeholder"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:33.385834980Z",
+        "data": "\u003c86\u003eApr 20 22:59:33 hostname-placeholder sshd[0000]: pam_unix(sshd:session): session opened for user Name-Placeholder by (uid=0)"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:33.442777573Z",
+        "data": "\u003c86\u003eApr 20 22:59:33 hostname-placeholder sshd[0000]: Received disconnect from 127.0.0.1 port 48224:11: disconnected by user"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:33.443058330Z",
+        "data": "\u003c86\u003eApr 20 22:59:33 hostname-placeholder sshd[0000]: Disconnected from 127.0.0.1 port 48224"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:33.556150377Z",
+        "data": "\u003c30\u003eApr 20 22:59:33 hostname-placeholder systemd: Created slice User Slice of Name-Placeholder."
+      },
+      {
+        "collection_time": "2021-04-21T03:52:13.438220932Z",
+        "data": "\u003c38\u003eApr 20 21:52:13 hostname-placeholder systemd-logind: New session 272973 of user root."
+      },
+      {
+        "collection_time": "2021-04-21T03:52:14.442816803Z",
+        "data": "\u003c38\u003eApr 20 21:52:14 hostname-placeholder systemd-logind: Removed session 272973."
+      },
+      {
+        "collection_time": "2021-04-21T05:16:51.593440373Z",
+        "data": "\u003c14\u003e1 2021-04-20T23:16:51.592-06:00 hostname-placeholder HSREQ 0000 - [Name-Placeholder@18060 REQID=\"00000000-0000-0000-0000-000000000000\"] 2021-04-20 23:16:51,591|1.1.1.1|00000000-0000-0000-0000-000000000000|200|GET|/ec/example.org%2Fm-MDBhNTEzODUxNjE4OTgyMDAwNTA1%2Fsou-rf2-example.org-0%2Fblobstore%2F454%2F376%2F00000000-0000-0000-0000-000000000000-vm-709881%2F00000000-0000-0000-0000-000000000000-vm-709881-2000_0_536870912000%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_00000000-0000-0000-0000-000000000000%2Fdata.patch..0035.7|/hostname-placeholder/ec/hash-placeholder/hash-placeholder/113/188/hash-placeholder.1618982000506367284-AC160B97|599187|708|0\n"
+      },
+      {
+        "collection_time": "2021-04-21T05:16:51.597867675Z",
+        "data": "\u003c14\u003e1 2021-04-20T23:16:51.596-06:00 hostname-placeholder HSREQ 0000 - [Name-Placeholder@18060 REQID=\"UNKNOWN\"] 2021-04-20 23:16:51,567|1.1.1.1|UNKNOWN|200|DELETE|/ec/example.org%2Fexample.org-sl-example.org-0%2Fblobstore%2F305%2F450%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_0_112589990684262400%2F.metadata_backup%2F86770_00000000-0000-0000-0000-000000000000.bak.gz|/hostname-placeholder/ec/hash-placeholder/hash-placeholder/203/090/hash-placeholder.1618957105315241114-AC109D15|0|29515|0\n"
+      },
+      {
+        "collection_time": "2021-04-21T04:59:31.008858460Z",
+        "data": "\u003c14\u003e1 2021-04-20T22:59:31.007-06:00 hostname-placeholder HSREQ 0000 - [Name-Placeholder@18060 REQID=\"00000000-0000-0000-0000-000000000000\"] 2021-04-20 22:59:30,956|1.1.1.1|00000000-0000-0000-0000-000000000000|200|PUT|/ec/example.org%2Fm-MDA3ZjczNTYxNjE4OTgxMDk1NTEx%2Fexample.org-sl-example.org-0%2Fblobstore%2F014%2F305%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_0_112589990684262400%2F00000000-0000-0000-0000-000000000000%2F00000000-0000-0000-0000-000000000000_00000000-0000-0000-0000-000000000000%2Fdata.patch.00002..0077.4|/hostname-placeholder/ec/hash-placeholder/hash-placeholder/246/241/hash-placeholder.1618981095511504149-AC109D14|1497966|51231|2a2e63fd06a5efa797d8fe25d601b57b\n"
+      }
+    ],
+    "start_time": "2021-04-14T15:16:33.222805373Z",
+    "type": "CLOUDIAN_HYPERSTORE"
+  }
+}
