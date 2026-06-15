@@ -952,7 +952,7 @@
                 "parsedUserAgent": {
                   "family": "USER_DEFINED"
                 },
-                "userAgent": "WordPress/6.4.3; https://education.njarmyguard.com"
+                "userAgent": "WordPress/6.4.3; https://dummy.domain.com"
               },
               "sentBytes": "311",
               "sessionId": "example.org"
